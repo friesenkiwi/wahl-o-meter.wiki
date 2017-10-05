@@ -1,4 +1,3 @@
-## Kategorisierung
 ### Problem/Aufgabenstellung
 Die Thesen der Wahl-O-Maten stehen jeweils einzeln für sich und sind nicht untereinander in Beziehung gesetzt, weder innerhalb eines Wahl-O-Mat (z.B. durch Einordnung in Themenkomplexe) noch zwischen den Wahl-O-Maten. Es gibt aber viele Themen und auch komplette Thesen, die über die verschiedenen Jahre, Wahlen, Parlamente und Länder in ähnlicher oder sogar komplett identischer Form/Formulierung immer wieder auftreten, z.B. die Frage nach dem Wahlrecht ab 16.
 Bislang haben wir die Thesen manuell ganz grob in "Kategorien" einsortiert, die wir willkürlich gebildet haben. Diese sind aber unterschiedlich umfangreich bzw. abgegrenzt, umfassen also unterschiedlich weit gefasste Fragen.
