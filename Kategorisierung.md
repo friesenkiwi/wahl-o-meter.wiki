@@ -9,7 +9,7 @@ Es gibt verschiedene Anforderungen, die berücksichtigt werden sollten. Die einz
     Jede These sollte genau einer generalisierten These zugeordnet werden, es sollte eine Kategorien-Hierarchie gebildet werden, also eine Art Baum, in mehreren Ebenen, z.B. der Art
 Politikfeld -> Thema -> These
     Als erste Ebene, also Politikfelder könnte man die Arbeitsbereiche des Bundestages nutzen:
-    https://dipbt.bundestag.de/dip21.web/bt
+    https://dipbt.bundestag.de/dip21.web/bt (so wie https://offenesparlament.de/)
     Als zweite Ebene dann wieder willkürliche Themen (evtl. auch nochmals unterteilen in Ober- und Unterthema?)
 "These" wäre dann so eine aus den ganzen Variationen abgeleitete generelle These. Bei Thesen, die nur einmal vorkommen, wäre das genau diese eine, bei Thesen, die sehr häufig vorkommen, müssten wir die hearusdestillieren, dabei wird die automatisch etwas "genereller", also sowas wie "Das aktive Wahlrecht sollte auf 16 Jahre festgelegt werden" käme dann raus und würde halt die Thesen zu Kommunal, Landtags, Europa- und Bundestagswahlrecht beinhalten. Die kann man nämlich natürlich eigentlich nicht alle gleichsetzen/identisch betrachten.
 2.    **Gewichtung**
